@@ -1,39 +1,35 @@
 {
-    "name": "snippets",
-    "displayName": "Adam's snippets",
-    "publisher": "adam",
-    "version": "0.0.1",
-    "engines": {
-        "vscode": "^1.0.0"
-    },
+    "name": "Adam's snippets",
     "contributes": {
         "snippets": [
             {
-                "language": "tex",
+                "language": [
+                    "tex"
+                ],
                 "path": "./latex.json"
             },
             {
-                "language": "latex",
-                "path": "./latex.json"
-            },
-            {
-                "language": "python",
+                "language": [
+                    "python"
+                ],
                 "path": "./python.json"
             },
             {
-                "language": "toml",
+                "language": [
+                    "toml"
+                ],
                 "path": "./toml.json"
             },
             {
-                "language": "yaml",
+                "language": [
+                    "yaml"
+                ],
                 "path": "./yaml.json"
             },
             {
-                "language": "gitignore",
-                "path": "./gitignore.json"
-            },
-            {
-                "language": "ignore",
+                "language": [
+                    "gitignore"
+                ],
                 "path": "./gitignore.json"
             }
         ]
