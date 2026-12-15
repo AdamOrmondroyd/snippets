@@ -6,31 +6,31 @@
                 "language": [
                     "tex"
                 ],
-                "path": "./latex.json"
+                "path": "./snippets/latex.json"
             },
             {
                 "language": [
                     "python"
                 ],
-                "path": "./python.json"
+                "path": "./snippets/python.json"
             },
             {
                 "language": [
                     "toml"
                 ],
-                "path": "./toml.json"
+                "path": "./snippets/toml.json"
             },
             {
                 "language": [
                     "yaml"
                 ],
-                "path": "./yaml.json"
+                "path": "./snippets/yaml.json"
             },
             {
                 "language": [
                     "gitignore"
                 ],
-                "path": "./gitignore.json"
+                "path": "./snippets/ignore.json"
             }
         ]
     }
